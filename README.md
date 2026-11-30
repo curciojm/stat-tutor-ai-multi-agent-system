@@ -2,9 +2,23 @@
 
 An AI-powered academic tutoring system for Statistics and Research Methodology, featuring multi-agent orchestration, hybrid Retrieval-Augmented Generation (RAG), semantic answer evaluation, and human-in-the-loop review.
 
-This repository contains the AI and RAG backend of **TeMa**, built with LangGraph, FastAPI, Redis, and Pinecone. It evolves the project's original Django-based implementation into an asynchronous, multi-agent architecture.
+This repository contains the current multi-agent AI backend of TeMa, which is being developed as the foundation for the next version of the educational platform.
 
-**Previous implementation:** [TeMa — Django-based application](https://tema-production-31a3.up.railway.app)
+### Project evolution
+
+TeMa started as a Django-based educational application integrating AI-powered assistance. That initial implementation provided the foundation for the project but did not include the multi-agent architecture described in this repository.
+
+The current implementation represents a substantial architectural evolution, introducing specialized AI agents orchestrated with LangGraph, hybrid RAG, asynchronous processing, persistent workflow state, and human-in-the-loop evaluation.
+
+**Important distinction:**
+- **Original Django application:** Earlier implementation with a traditional application architecture.
+- **Current implementation (this repository):** Multi-agent AI backend with specialized agents and orchestration through LangGraph, exposed through a FastAPI REST API.
+
+The new interactive web interface is currently under development.
+
+**Original Django application:** [View the previous implementation](https://tema-production-31a3.up.railway.app/).
+
+This earlier version is provided as a reference to the project's evolution and should not be considered a demonstration of the current multi-agent architecture.
 
 ---
 
